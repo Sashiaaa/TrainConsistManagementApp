@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Main {
+public class trainConsist {
     public static void main(String[] args) {
 
         List<String> bogieIds = new ArrayList<>();
